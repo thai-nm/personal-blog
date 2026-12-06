@@ -1,12 +1,4 @@
 <aside class="sidebar">
-  <a href="/about/" class="about-card">
-    <div class="card-head"><span>About</span><span>&rarr;</span></div>
-    {{ with .Site.Params.avatar }}
-    <div class="about-portrait"><img src="{{ . }}" alt="{{ $.Site.Params.author.name }}" loading="lazy"></div>
-    {{ end }}
-    <p>{{ .Site.Params.aboutShort }}</p>
-  </a>
-
   {{ with .Site.Params.now }}
   <section class="now-card">
     <div class="card-head">Now</div>
