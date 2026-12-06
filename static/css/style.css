@@ -680,7 +680,7 @@ article.post {
 }
 
 .about-hero-portrait {
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 1 / 1;
   border: 1px solid var(--rule-2);
   overflow: hidden;
 }

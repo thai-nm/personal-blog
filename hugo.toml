@@ -5,7 +5,7 @@ title = "Thai Station"
 [params]
     author.name = 'Thai Nguyen'
     description = 'DevOps, SRE, Cloud, System, etc.'
-    tagline = 'Cloud infrastructure · and everything else'
+    tagline = 'DevOps and personal notes'
     location = 'Hanoi · UTC+7'
     avatar = '/images/avatar.png'
     aboutShort = 'DevOps Engineer in Hanoi. Notes so I stop solving things twice.'
