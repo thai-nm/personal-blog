@@ -47,12 +47,6 @@
         <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">dark mode</button>
       </div>
     </div>
-    {{ $allPosts := where .Site.RegularPages "Section" "posts" }}
-    <div class="stamp-row">
-      <span>{{ len $allPosts }} posts since {{ (index (sort $allPosts "Date") 0).Date.Format "2006" }}</span>
-      {{ with (index (sort $allPosts "Date" "desc") 0) }}<span>Updated {{ .Date.Format "January 2, 2006" }}</span>{{ end }}
-      {{ with .Site.Params.location }}<span>{{ . }}</span>{{ end }}
-    </div>
   </header>
 
   <div class="page-grid">
